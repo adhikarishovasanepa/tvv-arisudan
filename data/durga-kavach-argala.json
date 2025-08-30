@@ -1,0 +1,549 @@
+{
+  "title": "Argala Stotram",
+  "author": "Rishi Markandeya",
+  "totalVerses": 27,
+  "category": "stotram",
+  "difficulty": "intermediate",
+  "estimatedReadingTime": 15,
+  "slug": "argala-stotram",
+  "verses": [
+    {
+      "id": 0,
+      "sanskrit": "अथार्गलास्तोत्रम्\nॐ अस्य श्रीअर्गलास्तोत्रमन्त्रस्य विष्णुऋषिः, अनुष्टुप् छन्दः, श्रीमहालक्ष्मीर्देवता, श्रीजगदम्बाप्रीतये सप्तशतीपाठाङ्गत्वेन जपे विनियोगः ॥",
+      "transliteration": "athārgalāstōtram\nōṁ asya śrīargalāstōtramantrasya viṣṇuṛṣiḥ, anuṣṭup chandaḥ, śrīmahālakṣmīrdēvatā, śrījagadambāprītyarthē saptaśatīpāṭhāṅgatvēna japē viniyōgaḥ ॥",
+      "wordMeaning": {
+        "atha": "now",
+        "argalāstōtram": "Argala Stotram (hymn of the bolt/remover of obstacles)",
+        "ōṁ": "sacred syllable",
+        "asya": "of this",
+        "śrīargalāstōtramantrasya": "of the auspicious Argala Stotram mantra",
+        "viṣṇuḥ": "Vishnu",
+        "ṛṣiḥ": "seer",
+        "anuṣṭup": "Anuṣṭup",
+        "chandaḥ": "meter",
+        "śrīmahālakṣmīḥ": "Śrī Mahālakṣmī",
+        "dēvatā": "deity",
+        "śrījagadambā": "auspicious Mother of the Universe",
+        "prītyarthē": "for the sake of pleasing",
+        "saptaśatīpāṭhāṅgatvēna": "as a limb of the Chandi Saptaśatī recitation",
+        "japē": "in recitation",
+        "viniyōgaḥ": "application/purpose"
+      },
+      "translation": "Now, the Argala Stotram.\nOm, for this auspicious Argala Stotram mantra, Vishnu is the seer, Anuṣṭup is the meter, Śrī Mahālakṣmī is the deity, and its purpose is the recitation as a limb of the Chandi Saptaśatī to please the auspicious Mother of the Universe.",
+      "meaning": "This introductory verse (saṅkalpa) establishes the ritual framework for the Argala Stotram, a hymn recited to remove obstacles and invoke the Goddess’s blessings as part of the Durga Saptashati. It identifies Vishnu as the seer (ṛṣiḥ), indicating the hymn’s divine origin through the preserver deity. The meter is Anuṣṭup, ensuring rhythmic recitation. The presiding deity is Śrī Mahālakṣmī, embodying wealth, prosperity, and divine grace. The purpose (viniyōgaḥ) is to please Jagadambā (the Mother of the Universe) as a preparatory recitation for the Chandi Saptaśatī. In the Shakta tradition, this saṅkalpa sanctifies the Argala Stotram as a supplicatory hymn, ensuring spiritual success and divine favor, particularly during Navaratri or for overcoming obstacles in the Kali Yuga."
+    },
+    {
+      "id": 1,
+      "sanskrit": "ॐ नमश्चण्डिकायै ॥",
+      "transliteration": "ōṁ namaścaṇḍikāyai ॥",
+      "wordMeaning": {
+        "ōṁ": "sacred syllable",
+        "namaḥ": "salutations",
+        "caṇḍikāyai": "to Caṇḍikā"
+      },
+      "translation": "Om, salutations to Caṇḍikā.",
+      "meaning": "This invocatory mantra serves as a reverential opening to the Argala Stotram, invoking Caṇḍikā, the fierce and protective form of Goddess Durga central to the Durga Saptashati. The sacred syllable ōṁ sanctifies the recitation, while namaḥ expresses reverence, and caṇḍikāyai addresses the Goddess as Caṇḍikā, the destroyer of evil and protector of devotees. In the Shakta tradition, this mantra establishes a spiritual connection, aligning the devotee with the Goddess’s divine energy before reciting the hymn’s supplicatory verses. It is often chanted to create a sacred space, particularly during Navaratri or for spiritual protection as part of the Chandi Saptaśatī recitation."
+    },
+    {
+      "id": 2,
+      "sanskrit": "मार्कण्डेय उवाच\nॐ जयन्ती मङ्गला काली भद्रकाली कपालिनी ।\nदुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते ॥ १ ॥",
+      "transliteration": "mārkaṇḍēya uvāca\nōṁ jayantī maṅgalā kāḷī bhadrakāḷī kapālinī ।\ndurgā kṣamā śivā dhātrī svāhā svadhā namō’stu tē ॥ 1 ॥",
+      "wordMeaning": {
+        "mārkaṇḍēya": "Mārkaṇḍeya (the sage)",
+        "uvāca": "said",
+        "ōṁ": "sacred syllable",
+        "jayantī": "the victorious one",
+        "maṅgalā": "the auspicious one",
+        "kāḷī": "Kāḷī (the dark Goddess)",
+        "bhadrakāḷī": "Bhadrakāḷī (the auspicious Kāḷī)",
+        "kapālinī": "she who holds a skull",
+        "durgā": "Durgā (the invincible one)",
+        "kṣamā": "forgiveness",
+        "śivā": "Śivā (the auspicious one, consort of Shiva)",
+        "dhātrī": "the nurturer",
+        "svāhā": "offering to the gods",
+        "svadhā": "offering to ancestors",
+        "namaḥ": "salutations",
+        "astu": "may there be",
+        "tē": "to you"
+      },
+      "translation": "Mārkaṇḍeya said:\nOm, salutations to you, Jayantī, Maṅgalā, Kāḷī, Bhadrakāḷī, Kapālinī, Durgā, Kṣamā, Śivā, Dhātrī, Svāhā, and Svadhā.",
+      "meaning": "This first core verse of the Argala Stotram, attributed to Sage Mārkaṇḍeya, opens the hymn with salutations to multiple forms of Goddess Durga, invoking her diverse aspects to remove obstacles and grant blessings. The names—Jayantī (victorious), Maṅgalā (auspicious), Kāḷī (dark destroyer of time), Bhadrakāḷī (auspicious Kāḷī), Kapālinī (skull-bearer, fierce form), Durgā (invincible), Kṣamā (forgiveness), Śivā (Shiva’s consort), Dhātrī (nurturer), Svāhā (offering to gods), and Svadhā (offering to ancestors)—reflect her multifaceted nature, encompassing victory, auspiciousness, destruction of evil, compassion, and cosmic sustenance. In the Shakta tradition, within the Durga Saptashati, this verse sets the supplicatory tone of the Argala Stotram, preparing the devotee for the Chandi Saptaśatī by invoking the Goddess’s power to clear obstacles and bestow divine favor in the Kali Yuga, aligning with the saṅkalpa’s purpose of pleasing Jagadambā."
+    },
+    {
+      "id": 3,
+      "sanskrit": "जय त्वं देवि चामुण्डे जय भूतार्तिहारिणि ।\nजय सर्वगते देवि कालरात्रि नमोऽस्तु ते ॥ २ ॥",
+      "transliteration": "jaya tvaṁ dēvi cāmuṇḍē jaya bhūtārtihāriṇi ।\njaya sarvagatē dēvi kālarātri namō’stu tē ॥ 2 ॥",
+      "wordMeaning": {
+        "jaya": "victory (to you)",
+        "tvaṁ": "you",
+        "dēvi": "O Goddess",
+        "cāmuṇḍē": "Cāmuṇḍā (slayer of Caṇḍa and Muṇḍa)",
+        "bhūtārtihāriṇi": "remover of beings’ suffering",
+        "sarvagatē": "all-pervading",
+        "kālarātri": "Kālarātri (dark night, destroyer of time)",
+        "namaḥ": "salutations",
+        "astu": "may there be",
+        "tē": "to you"
+      },
+      "translation": "Victory to you, O Goddess Cāmuṇḍā, victory to the remover of beings’ suffering, victory to the all-pervading Goddess Kālarātri, salutations to you.",
+      "meaning": "This second core verse of the Argala Stotram continues the hymn’s supplicatory praise, invoking the Goddess as Cāmuṇḍā (the fierce slayer of demons Caṇḍa and Muṇḍa, embodying protection), Bhūtārtihāriṇī (remover of creatures’ suffering, symbolizing compassion), and Kālarātri (the dark night, destroyer of time and ignorance, representing cosmic dissolution). The repeated use of jaya (victory) and namaḥ (salutations) emphasizes devotion and the request for divine favor. In the Shakta tradition, within the Durga Saptashati, this verse seeks the Goddess’s blessings to remove obstacles and grant protection, aligning with the saṅkalpa’s purpose of pleasing Jagadambā for spiritual success in the Kali Yuga."
+    },
+    {
+      "id": 4,
+      "sanskrit": "मधुकैटभविद्राविविधातृवरदे नमः ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ३ ॥",
+      "transliteration": "madhukaiṭabhavidrāvīvidhātṛvaradē namaḥ ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 3 ॥",
+      "wordMeaning": {
+        "madhukaiṭabhavidrāvī": "disperser of Madhu and Kaiṭabha",
+        "vidhātṛvaradē": "granter of boons to Brahma",
+        "namaḥ": "salutations",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "Salutations to the disperser of Madhu and Kaiṭabha and granter of boons to Brahma. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This third core verse praises the Goddess as the disperser of demons Madhu and Kaiṭabha (madhukaiṭabhavidrāvī), referencing her role in protecting Brahma at creation’s dawn, and as the granter of boons to Brahma (vidhātṛvaradē). It petitions her to grant divine form (rūpaṁ, spiritual or physical beauty), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, within the Durga Saptashati, this verse invokes the Goddess’s power to overcome primordial chaos and seeks her blessings for spiritual and worldly success, aligning with the Argala Stotram’s purpose of removing obstacles."
+    },
+    {
+      "id": 5,
+      "sanskrit": "महिषासुरनिर्णाशि भक्तानां सुखदे नमः ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ४ ॥",
+      "transliteration": "mahiṣāsuranirṇāśi bhaktānāṁ sukhadē namaḥ ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 4 ॥",
+      "wordMeaning": {
+        "mahiṣāsuranirṇāśi": "destroyer of Mahiṣāsura",
+        "bhaktānāṁ": "of devotees",
+        "sukhadē": "giver of happiness",
+        "namaḥ": "salutations",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "Salutations to the destroyer of Mahiṣāsura and giver of happiness to devotees. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This fourth core verse praises the Goddess as the destroyer of the demon Mahiṣāsura (mahiṣāsuranirṇāśi), referencing her triumph in the Durga Saptashati’s second chapter, and as the giver of happiness to devotees (bhaktānāṁ sukhadē). It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s protective power and seeks her blessings for joy and success, reinforcing the Argala Stotram’s role in removing obstacles."
+    },
+    {
+      "id": 6,
+      "sanskrit": "रक्तबीजवधे देवि चण्डमुण्डविनाशिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ५ ॥",
+      "transliteration": "raktabījavadhē dēvi caṇḍamuṇḍavināśini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 5 ॥",
+      "wordMeaning": {
+        "raktabījavadhē": "slayer of Raktabīja",
+        "dēvi": "O Goddess",
+        "caṇḍamuṇḍavināśini": "destroyer of Caṇḍa and Muṇḍa",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess, slayer of Raktabīja and destroyer of Caṇḍa and Muṇḍa. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This fifth core verse praises the Goddess as the slayer of Raktabīja (raktabījavadhē), referencing her victory over the demon whose blood spawned duplicates, and as the destroyer of Caṇḍa and Muṇḍa (caṇḍamuṇḍavināśini), linking to her form as Cāmuṇḍā. It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s fierce power to overcome formidable obstacles, aligning with the Argala Stotram’s supplicatory purpose within the Durga Saptashati."
+    },
+    {
+      "id": 7,
+      "sanskrit": "शुम्भस्यैव निशुम्भस्य धूम्राक्षस्य च मर्दिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ६ ॥",
+      "transliteration": "śumbhasyaiva niśumbhasya dhūmrākṣasya ca mardini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 6 ॥",
+      "wordMeaning": {
+        "śumbhasya": "of Śumbha",
+        "ēva": "indeed",
+        "niśumbhasya": "of Niśumbha",
+        "dhūmrākṣasya": "of Dhūmrākṣa",
+        "ca": "and",
+        "mardini": "slayer",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Slayer of Śumbha, Niśumbha, and Dhūmrākṣa. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This sixth core verse praises the Goddess as the slayer (mardini) of the demons Śumbha, Niśumbha, and Dhūmrākṣa, referencing her victories in the Durga Saptashati’s later chapters. It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s supreme power to defeat powerful adversaries, seeking her blessings for triumph and glory, aligning with the Argala Stotram’s purpose of removing obstacles within the Durga Saptashati."
+    },
+    {
+      "id": 8,
+      "sanskrit": "वन्दिताङ्घ्रियुगे देवि सर्वसौभाग्यदायिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ७ ॥",
+      "transliteration": "vanditāṅghriyugē dēvi sarvasaubhāgyadāyini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 7 ॥",
+      "wordMeaning": {
+        "vanditāṅghriyugē": "whose pair of feet are revered",
+        "dēvi": "O Goddess",
+        "sarvasaubhāgyadāyini": "bestower of all prosperity",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess, whose pair of feet are revered, bestower of all prosperity. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This seventh core verse of the Argala Stotram praises the Goddess as vanditāṅghriyugē (whose feet are revered, symbolizing devotion and surrender) and sarvasaubhāgyadāyini (bestower of all prosperity, encompassing material and spiritual wealth). It repeats the supplicatory refrain, requesting divine form (rūpaṁ, spiritual or physical beauty), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, within the Durga Saptashati, this verse invokes the Goddess’s grace to grant comprehensive prosperity and protection, aligning with the saṅkalpa’s purpose of pleasing Jagadambā to remove obstacles."
+    },
+    {
+      "id": 9,
+      "sanskrit": "अचिन्त्यरूपचरिते सर्वशत्रुविनाशिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ८ ॥",
+      "transliteration": "acintyarūpacaritē sarvaśatruvināśini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 8 ॥",
+      "wordMeaning": {
+        "acintyarūpacaritē": "of inconceivable form and deeds",
+        "sarvaśatruvināśini": "destroyer of all enemies",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess of inconceivable form and deeds, destroyer of all enemies. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This eighth core verse praises the Goddess as acintyarūpacaritē (having inconceivable form and deeds, symbolizing her transcendent nature) and sarvaśatruvināśini (destroyer of all enemies, both external and internal, such as ignorance). It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s boundless power to overcome all obstacles, aligning with the Argala Stotram’s purpose of securing divine favor within the Durga Saptashati."
+    },
+    {
+      "id": 10,
+      "sanskrit": "नतेभ्यः सर्वदा भक्त्या चण्डिके दुरितापहे ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ९ ॥",
+      "transliteration": "natēbhyaḥ sarvadā bhaktyā caṇḍikē duritāpahē ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 9 ॥",
+      "wordMeaning": {
+        "natēbhyaḥ": "to those who bow",
+        "sarvadā": "always",
+        "bhaktyā": "with devotion",
+        "caṇḍikē": "O Caṇḍikā",
+        "duritāpahē": "remover of sins/misfortunes",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Caṇḍikā, remover of sins, to those who always bow with devotion. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This ninth core verse praises the Goddess as Caṇḍikē (Caṇḍikā, the fierce Goddess central to the Durga Saptashati) and duritāpahē (remover of sins or misfortunes), addressing those who offer devoted obeisance (natēbhyaḥ sarvadā bhaktyā). It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse emphasizes the power of devotion to secure the Goddess’s grace for purification and success, aligning with the saṅkalpa’s purpose of pleasing Jagadambā."
+    },
+    {
+      "id": 11,
+      "sanskrit": "स्तुवद्भ्यो भक्तिपूर्वं त्वां चण्डिके व्याधिनाशिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १० ॥",
+      "transliteration": "stuvadbhyō bhaktipūrvaṁ tvāṁ caṇḍikē vyādhināśini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 10 ॥",
+      "wordMeaning": {
+        "stuvadbhyō": "to those who praise",
+        "bhaktipūrvaṁ": "with devotion",
+        "tvāṁ": "you",
+        "caṇḍikē": "O Caṇḍikā",
+        "vyādhināśini": "destroyer of diseases",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Caṇḍikā, destroyer of diseases, to those who praise you with devotion. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This tenth core verse praises the Goddess as Caṇḍikē (Caṇḍikā) and vyādhināśini (destroyer of diseases, both physical and spiritual), addressing those who offer devoted praise (stuvadbhyō bhaktipūrvaṁ). It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse highlights the Goddess’s healing power and the efficacy of devotional praise in securing her blessings, aligning with the Argala Stotram’s supplicatory purpose within the Durga Saptashati."
+    },
+    {
+      "id": 12,
+      "sanskrit": "चण्डिके सततं ये त्वामर्चयन्तीह भक्तितः ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ ११ ॥",
+      "transliteration": "caṇḍikē satataṁ yē tvāmarcayantīha bhaktitaḥ ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 11 ॥",
+      "wordMeaning": {
+        "caṇḍikē": "O Caṇḍikā",
+        "satataṁ": "constantly",
+        "yē": "those who",
+        "tvām": "you",
+        "arcayanti": "worship",
+        "iha": "here",
+        "bhaktitaḥ": "with devotion",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Caṇḍikā, to those who constantly worship you here with devotion. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This eleventh core verse addresses the Goddess as Caṇḍikē (Caṇḍikā), focusing on those who constantly worship her with devotion (satataṁ yē tvām arcayanti iha bhaktitaḥ). It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse underscores the importance of consistent devotion in invoking the Goddess’s blessings for success and protection, aligning with the saṅkalpa’s purpose of pleasing Jagadambā within the Durga Saptashati."
+    },
+    {
+      "id": 13,
+      "sanskrit": "देहि सौभाग्यमारोग्यं देहि मे परमं सुखम् ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १२ ॥",
+      "transliteration": "dēhi saubhāgyamārōgyaṁ dēhi mē paramaṁ sukham ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 12 ॥",
+      "wordMeaning": {
+        "dēhi": "grant",
+        "saubhāgyam": "prosperity",
+        "ārōgyaṁ": "health",
+        "mē": "to me",
+        "paramaṁ": "supreme",
+        "sukham": "happiness",
+        "rūpaṁ": "form",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "Grant me prosperity, health, and supreme happiness. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This twelfth core verse directly petitions the Goddess to grant prosperity (saubhāgyam), health (ārōgyaṁ), and supreme happiness (paramaṁ sukham), expanding the supplicatory refrain to include these boons alongside divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, within the Durga Saptashati, this verse emphasizes the Goddess’s role as the bestower of comprehensive well-being, aligning with the Argala Stotram’s purpose of removing obstacles and securing divine blessings."
+    },
+    {
+      "id": 14,
+      "sanskrit": "विधेहि द्विषतां नाशं विधेहि बलमुच्चकैः ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १३ ॥",
+      "transliteration": "vidhēhi dviṣatāṁ nāśaṁ vidhēhi balamuccakaiḥ ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 13 ॥",
+      "wordMeaning": {
+        "vidhēhi": "grant/ordain",
+        "dviṣatāṁ": "of enemies",
+        "nāśaṁ": "destruction",
+        "balam": "strength",
+        "uccakaiḥ": "great/high",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "Grant the destruction of enemies and great strength. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This thirteenth core verse of the Argala Stotram petitions the Goddess to grant the destruction of enemies (dviṣatāṁ nāśaṁ) and great strength (balam uccakaiḥ), expanding the supplicatory refrain to include these boons alongside divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, within the Durga Saptashati, this verse invokes the Goddess’s power to annihilate obstacles and empower the devotee with strength, aligning with the saṅkalpa’s purpose of pleasing Jagadambā for protection and success."
+    },
+    {
+      "id": 15,
+      "sanskrit": "विधेहि देवि कल्याणं विधेहि परमां श्रियम् ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १४ ॥",
+      "transliteration": "vidhēhi dēvi kalyāṇaṁ vidhēhi paramāṁ śriyam ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 14 ॥",
+      "wordMeaning": {
+        "vidhēhi": "grant/ordain",
+        "dēvi": "O Goddess",
+        "kalyāṇaṁ": "welfare",
+        "paramāṁ": "supreme",
+        "śriyam": "prosperity",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess, grant welfare and supreme prosperity. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This fourteenth core verse petitions the Goddess to grant welfare (kalyāṇaṁ, encompassing spiritual and material well-being) and supreme prosperity (paramāṁ śriyam), alongside the standard refrain of divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s benevolence to ensure comprehensive well-being and wealth, aligning with the Argala Stotram’s purpose of removing obstacles and securing divine blessings."
+    },
+    {
+      "id": 16,
+      "sanskrit": "सुरासुरशिरोरत्ननिघृष्टचरणेऽम्बिके ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १५ ॥",
+      "transliteration": "surāsuraśirōratnanighṛṣṭacaraṇē’mbikē ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 15 ॥",
+      "wordMeaning": {
+        "sura": "gods",
+        "asura": "demons",
+        "śirōratna": "jewel-like heads",
+        "nighṛṣṭa": "rubbed/touched",
+        "caraṇē": "at the feet",
+        "ambikē": "O Ambikā (Mother Goddess)",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Ambikā, whose feet are touched by the jewel-like heads of gods and demons. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This fifteenth core verse praises the Goddess as Ambikē (the Mother Goddess), whose feet are revered by the jewel-like heads of gods and demons (surāsuraśirōratnanighṛṣṭacaraṇē), signifying her universal sovereignty. It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse emphasizes the Goddess’s supreme authority and the devotee’s surrender, aligning with the saṅkalpa’s purpose of pleasing Jagadambā."
+    },
+    {
+      "id": 17,
+      "sanskrit": "विद्यावन्तं यशस्वन्तं लक्ष्मीवन्तं जनं कुरु ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १६ ॥",
+      "transliteration": "vidyāvantaṁ yaśasvantaṁ lakṣmīvantaṁ janaṁ kuru ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 16 ॥",
+      "wordMeaning": {
+        "vidyāvantaṁ": "endowed with knowledge",
+        "yaśasvantaṁ": "endowed with fame",
+        "lakṣmīvantaṁ": "endowed with wealth",
+        "janaṁ": "person (me)",
+        "kuru": "make",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "Make me a person endowed with knowledge, fame, and wealth. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This sixteenth core verse petitions the Goddess to make the devotee (janaṁ) endowed with knowledge (vidyāvantaṁ), fame (yaśasvantaṁ), and wealth (lakṣmīvantaṁ), alongside the standard refrain of divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse invokes the Goddess’s blessings for intellectual, social, and material prosperity, aligning with the Argala Stotram’s purpose of securing comprehensive success."
+    },
+    {
+      "id": 18,
+      "sanskrit": "प्रचण्डदैत्यदर्पघ्ने चण्डिके प्रणताय मे ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १७ ॥",
+      "transliteration": "pracaṇḍadaityadarpaghnē caṇḍikē praṇatāya mē ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 17 ॥",
+      "wordMeaning": {
+        "pracaṇḍadaityadarpaghnē": "destroyer of the pride of fierce demons",
+        "caṇḍikē": "O Caṇḍikā",
+        "praṇatāya": "to the one who bows",
+        "mē": "me",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Caṇḍikā, destroyer of the pride of fierce demons, to me who bows. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This seventeenth core verse praises the Goddess as Caṇḍikē (Caṇḍikā, the fierce Goddess) and pracaṇḍadaityadarpaghnē (destroyer of the pride of fierce demons), addressing the devotee who bows (praṇatāya mē). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse emphasizes the Goddess’s power to humble formidable adversaries and rewards devotion, aligning with the saṅkalpa’s purpose."
+    },
+    {
+      "id": 19,
+      "sanskrit": "चतुर्भुजे चतुर्वक्त्रसंस्तुते परमेश्वरि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १८ ॥",
+      "transliteration": "caturbhujē caturvaktrasaṁstutē paramēśvari ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 18 ॥",
+      "wordMeaning": {
+        "caturbhujē": "four-armed",
+        "caturvaktrasaṁstutē": "praised by four-faced (Brahma)",
+        "paramēśvari": "supreme Goddess",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O four-armed supreme Goddess, praised by the four-faced Brahma. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This eighteenth core verse praises the Goddess as caturbhujē (four-armed, symbolizing her omnipotence), caturvaktrasaṁstutē (praised by Brahma, the four-faced creator), and paramēśvari (supreme Goddess). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse exalts the Goddess’s divine authority and seeks her blessings through devotion, aligning with the Argala Stotram’s purpose of removing obstacles."
+    },
+    {
+      "id": 20,
+      "sanskrit": "कृष्णेन संस्तुते देवि शश्वद्भक्त्या सदाम्बिके ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ १९ ॥",
+      "transliteration": "kṛṣṇēna saṁstutē dēvi śaśvadbhhaktyā sadāmbikē ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 19 ॥",
+      "wordMeaning": {
+        "kṛṣṇēna": "by Kṛṣṇa",
+        "saṁstutē": "praised",
+        "dēvi": "O Goddess",
+        "śaśvat": "eternally",
+        "bhaktyā": "with devotion",
+        "sadā": "always",
+        "ambikē": "O Ambikā (Mother Goddess)",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess Ambikā, eternally praised with devotion by Kṛṣṇa. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This nineteenth core verse of the Argala Stotram praises the Goddess as Ambikē (Mother Goddess), who is eternally praised with devotion by Kṛṣṇa (kṛṣṇēna saṁstutē śaśvadbhhaktyā), signifying her divine eminence recognized by Viṣṇu’s incarnation. It repeats the supplicatory refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, within the Durga Saptashati, this verse emphasizes the Goddess’s universal reverence and seeks her blessings through devotion, aligning with the saṅkalpa’s purpose of pleasing Jagadambā."
+    },
+    {
+      "id": 21,
+      "sanskrit": "हिमाचलसुतानाथसंस्तुते परमेश्वरि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ २० ॥",
+      "transliteration": "himācalasutānāthasaṁstutē paramēśvari ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 20 ॥",
+      "wordMeaning": {
+        "himācalasutā": "daughter of Himācala (Pārvatī)",
+        "nāthasaṁstutē": "praised by her lord (Shiva)",
+        "paramēśvari": "supreme Goddess",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O supreme Goddess, daughter of Himācala, praised by her lord Shiva. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This twentieth core verse praises the Goddess as paramēśvari (supreme Goddess) and himācalasutā (daughter of Himācala, i.e., Pārvatī), who is praised by her lord Shiva (nāthasaṁstutē). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse exalts the Goddess’s divine consortship with Shiva and seeks her blessings, aligning with the saṅkalpa’s purpose. In standard editions, this is typically the final verse of the Argala Stotram."
+    },
+    {
+      "id": 22,
+      "sanskrit": "इन्द्राणीपतिसद्भावपूजिते परमेश्वरि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ २१ ॥",
+      "transliteration": "indrāṇīpatisadbhāvapūjitē paramēśvari ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 21 ॥",
+      "wordMeaning": {
+        "indrāṇīpati": "lord of Indrāṇī (Indra)",
+        "sadbhāvapūjitē": "worshipped with true devotion",
+        "paramēśvari": "supreme Goddess",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O supreme Goddess, worshipped with true devotion by the lord of Indrāṇī (Indra). Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This twenty-first core verse, an extension beyond the standard 20 verses, praises the Goddess as paramēśvari (supreme Goddess), worshipped with true devotion by Indra, the lord of Indrāṇī (indrāṇīpatisadbhāvapūjitē). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse likely reflects a variant text, emphasizing the Goddess’s reverence by celestial beings and seeking her blessings through devotion."
+    },
+    {
+      "id": 23,
+      "sanskrit": "देवि प्रचण्डदोर्दण्डदैत्यदर्पविनाशिनि ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ २२ ॥",
+      "transliteration": "dēvi pracaṇḍadōrdaṇḍadaityadarpavināśini ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 22 ॥",
+      "wordMeaning": {
+        "dēvi": "O Goddess",
+        "pracaṇḍadōrdaṇḍa": "with fierce and mighty arms",
+        "daityadarpavināśini": "destroyer of the pride of demons",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess, with fierce and mighty arms, destroyer of the pride of demons. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This twenty-second core verse, an extension beyond the standard 20 verses, praises the Goddess as having fierce and mighty arms (pracaṇḍadōrdaṇḍa) and as the destroyer of demons’ pride (daityadarpavināśini). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse likely reflects a variant text, emphasizing the Goddess’s martial prowess and seeking her protective blessings."
+    },
+    {
+      "id": 24,
+      "sanskrit": "देवि भक्तजनोद्दामदत्तानन्दोदयेऽम्बिके ।\nरूपं देहि जयं देहि यशो देहि द्विषो जहि ॥ २३ ॥",
+      "transliteration": "dēvi bhaktajanauddāmadattānandōdayē’mbikē ।\nrūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi ॥ 23 ॥",
+      "wordMeaning": {
+        "dēvi": "O Goddess",
+        "bhaktajana": "devotees",
+        "uddāma": "abundant",
+        "dattānandōdayē": "giver of the rise of bliss",
+        "ambikē": "O Ambikā",
+        "rūpaṁ": "form",
+        "dēhi": "grant",
+        "jayaṁ": "victory",
+        "yaśō": "fame",
+        "dviṣō": "enemies",
+        "jahi": "destroy"
+      },
+      "translation": "O Goddess Ambikā, giver of abundant bliss to devotees. Grant me form, grant me victory, grant me fame, and destroy my enemies.",
+      "meaning": "This twenty-third core verse, an extension beyond the standard 20 verses, praises the Goddess as Ambikē (Mother Goddess), who grants abundant bliss to devotees (bhaktajanauddāmadattānandōdayē). It repeats the refrain, requesting divine form (rūpaṁ), victory (jayaṁ), fame (yaśō), and the destruction of enemies (dviṣō jahi). In the Shakta tradition, this verse likely reflects a variant text, emphasizing the Goddess’s role as the bestower of spiritual joy and seeking her blessings for devotees."
+    },
+    {
+      "id": 25,
+      "sanskrit": "पत्नीं मनोरमां देहि मनोवृत्तानुसारिणीम्।\nतारिणीं दुर्गसंसारसागरस्य कुलोद्भवाम् ॥ २४ ॥",
+      "transliteration": "patnīṁ manōramāṁ dēhi manōvṛttānusāriṇīm ।\ntāriṇīṁ durgasaṁsārasāgarasya kulōdbhavām ॥ 24 ॥",
+      "wordMeaning": {
+        "patnīṁ": "wife",
+        "manōramāṁ": "pleasing/charming",
+        "dēhi": "grant",
+        "manōvṛttānusāriṇīm": "following the inclinations of the mind",
+        "tāriṇīṁ": "liberator",
+        "durgasaṁsārasāgarasya": "of the difficult ocean of worldly existence",
+        "kulōdbhavām": "born of a noble family"
+      },
+      "translation": "Grant me a pleasing wife who follows the inclinations of my mind, a liberator born of a noble family who crosses the difficult ocean of worldly existence.",
+      "meaning": "This twenty-fourth core verse, part of an extended Argala Stotram beyond the standard 20 verses, petitions the Goddess to grant a pleasing wife (patnīṁ manōramāṁ) who aligns with the devotee’s mental inclinations (manōvṛttānusāriṇīm) and is a liberator (tāriṇīṁ) capable of helping cross the difficult ocean of worldly existence (durgasaṁsārasāgarasya), born of a noble family (kulōdbhavām). In the Shakta tradition, this verse seeks both a virtuous spouse and spiritual liberation, reflecting the Goddess’s role as a bestower of worldly and transcendent blessings. The absence of the standard refrain (rūpaṁ dēhi jayaṁ dēhi yaśō dēhi dviṣō jahi) marks a shift to specific familial and spiritual boons, aligning with the saṅkalpa’s purpose of pleasing Jagadambā."
+    },
+    {
+      "id": 26,
+      "sanskrit": "इदं स्तोत्रं पठित्वा तु महास्तोत्रं पठेन्नरः ।\nस तु सप्तशतीसंख्यावरमाप्नोति सम्पदाम् ॥ ॐ ॥ २५ ॥",
+      "transliteration": "idaṁ stōtraṁ paṭhitvā tu mahāstōtraṁ paṭhēnnaraḥ ।\nsa tu saptaśatīsaṁkhyāvaramāpnōti sampadām ॥ ōṁ ॥ 25 ॥",
+      "wordMeaning": {
+        "idaṁ": "this",
+        "stōtraṁ": "hymn",
+        "paṭhitvā": "having recited",
+        "tu": "indeed",
+        "mahāstōtraṁ": "great hymn (Chandi Saptaśatī)",
+        "paṭhēt": "should recite",
+        "naraḥ": "person",
+        "sa": "he",
+        "saptaśatīsaṁkhyāvaram": "the merit equivalent to reciting the Saptaśatī",
+        "āpnōti": "attains",
+        "sampadām": "of wealth/prosperity",
+        "ōṁ": "sacred syllable"
+      },
+      "translation": "Having recited this hymn, if a person recites the great hymn (Chandi Saptaśatī), he attains the merit equivalent to reciting the Saptaśatī and gains wealth. Ōṁ.",
+      "meaning": "This twenty-fifth core verse, part of an extended Argala Stotram, emphasizes the spiritual and material benefits of reciting this hymn (idaṁ stōtraṁ, the Argala Stotram) followed by the Chandi Saptaśatī (mahāstōtraṁ). The devotee (naraḥ) who does so attains the merit equivalent to reciting the Saptaśatī (saptaśatīsaṁkhyāvaram) and gains wealth (sampadām), encompassing spiritual and material prosperity. In the Shakta tradition, this verse underscores the Argala Stotram’s role as a preparatory hymn that enhances the efficacy of the Chandi Saptaśatī, aligning with the saṅkalpa’s purpose of pleasing Jagadambā. The concluding ōṁ reinforces the verse’s sanctity."
+    },  
+    {
+      "id": 27,
+      "sanskrit": "स्वस्ति श्रीदेव्या अर्गलास्तोत्रं ।",
+      "transliteration": "svasti śrīdēvyā argalāstōtraṁ ।",
+      "wordMeaning": {
+        "svasti": "auspiciousness/blessing",
+        "śrīdēvyā": "of the auspicious Goddess",
+        "argalāstōtraṁ": "Argala Stotram (hymn of the bolt/remover of obstacles)"
+      },
+      "translation": "Auspiciousness (be to) the Argala Stotram of the auspicious Goddess.",
+      "meaning": "This concluding phrase serves as a benediction, invoking auspiciousness (svasti) for the Argala Stotram of the auspicious Goddess (śrīdēvyā). It marks the formal closure of the hymn, affirming its sanctity and efficacy in removing obstacles and invoking divine blessings. In the Shakta tradition, such benedictions seal the recitation with divine favor, ensuring the devotee’s spiritual and material well-being."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON File Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#6b7280',
+                        accent: '#10b981',
+                        danger: '#ef4444',
+                        warning: '#f59e0b',
+                        background: '#f9fafb'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background min-h-screen font-sans">
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">JSON File Editor</h1>
+            <p class="text-gray-600">Browse, edit, and save JSON files</p>
+        </header>
+
+        <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+            <!-- File Input Section -->
+            <div class="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center mb-6 hover:border-primary transition-colors duration-200">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto text-gray-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                </svg>
+                <h2 class="text-lg font-medium text-gray-700 mb-2">Choose a JSON file</h2>
+                <p class="text-gray-500 text-sm mb-4">Browse your device to select a JSON file to edit</p>
+                <label class="bg-primary hover:bg-primary/90 text-white font-medium py-2 px-4 rounded-md cursor-pointer transition-colors duration-200 inline-flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                    </svg>
+                    Browse Files
+                    <input type="file" id="fileInput" accept=".json" class="hidden" />
+                </label>
+                <p id="fileName" class="mt-3 text-sm text-gray-600 hidden">Selected: <span id="fileNameText"></span></p>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div id="loading" class="hidden items-center justify-center py-4">
+                <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div>
+                <span class="ml-2 text-gray-600">Processing file...</span>
+            </div>
+
+            <!-- Error Message -->
+            <div id="error" class="hidden bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded relative mb-4" role="alert">
+                <strong class="font-bold">Error: </strong>
+                <span class="block sm:inline" id="errorMessage">An error occurred.</span>
+            </div>
+
+            <!-- Success Message -->
+            <div id="success" class="hidden bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded relative mb-4" role="alert">
+                <strong class="font-bold">Success: </strong>
+                <span class="block sm:inline" id="successMessage">Operation completed successfully.</span>
+            </div>
+
+            <!-- Editor Section -->
+            <div id="editorSection" class="hidden">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4">
+                    <div>
+                        <h2 class="text-xl font-semibold text-gray-800">JSON Editor</h2>
+                        <p class="text-sm text-gray-600 mt-1" id="fileInfo"></p>
+                    </div>
+                    <div class="flex gap-2 mt-4 md:mt-0">
+                        <button id="validateBtn" class="bg-secondary hover:bg-secondary/90 text-white font-medium py-2 px-4 rounded-md transition-colors duration-200 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.165-2.052-.477-3.016z" />
+                            </svg>
+                            Validate
+                        </button>
+                        <button id="saveBtn" class="bg-accent hover:bg-accent/90 text-white font-medium py-2 px-4 rounded-md transition-colors duration-200 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
+                            </svg>
+                            Save Changes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- JSON Editor -->
+                <div class="relative">
+                    <textarea id="jsonEditor" class="w-full h-96 p-4 border border-gray-300 rounded-md font-mono text-sm focus:ring-primary focus:border-primary resize-none" 
+                              placeholder="JSON content will appear here..."></textarea>
+                    <div id="validationStatus" class="absolute top-2 right-2 hidden px-2 py-1 text-xs rounded-md"></div>
+                </div>
+
+                <!-- JSON Info -->
+                <div id="jsonInfo" class="mt-4 p-4 bg-gray-50 rounded-md">
+                    <h3 class="font-medium text-gray-800 mb-2">JSON Information</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                        <div>
+                            <span class="text-gray-600">File Size:</span>
+                            <span id="fileSize" class="ml-2 font-medium">-</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Line Count:</span>
+                            <span id="lineCount" class="ml-2 font-medium">-</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Character Count:</span>
+                            <span id="charCount" class="ml-2 font-medium">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="text-center py-12">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto text-gray-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <h3 class="text-lg font-medium text-gray-700 mb-2">No file loaded</h2>
+                <p class="text-gray-500">Select a JSON file using the browse button above to start editing.</p>
+            </div>
+        </div>
+
+        <div class="text-center text-sm text-gray-500">
+            <p>Note: This is a client-side application. When saving, your browser will download the modified file.</p>
+        </div>
+    </div>
+
+    <script>
+        // Elements
+        const fileInput = document.getElementById('fileInput');
+        const fileName = document.getElementById('fileName');
+        const fileNameText = document.getElementById('fileNameText');
+        const loading = document.getElementById('loading');
+        const error = document.getElementById('error');
+        const errorMessage = document.getElementById('errorMessage');
+        const success = document.getElementById('success');
+        const successMessage = document.getElementById('successMessage');
+        const editorSection = document.getElementById('editorSection');
+        const emptyState = document.getElementById('emptyState');
+        const jsonEditor = document.getElementById('jsonEditor');
+        const validateBtn = document.getElementById('validateBtn');
+        const saveBtn = document.getElementById('saveBtn');
+        const validationStatus = document.getElementById('validationStatus');
+        const jsonInfo = document.getElementById('jsonInfo');
+        const fileSize = document.getElementById('fileSize');
+        const lineCount = document.getElementById('lineCount');
+        const charCount = document.getElementById('charCount');
+        const fileInfo = document.getElementById('fileInfo');
+
+        // Current file data
+        let currentFile = null;
+        let currentContent = '';
+
+        // Hide all messages initially
+        hideError();
+        hideSuccess();
+
+        // File input change handler
+        fileInput.addEventListener('change', async (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            if (!file.name.endsWith('.json')) {
+                showError('Please select a JSON file (.json extension)');
+                fileInput.value = '';
+                return;
+            }
+
+            // Reset states
+            hideError();
+            hideSuccess();
+            loading.classList.remove('hidden');
+            editorSection.classList.add('hidden');
+            emptyState.classList.add('hidden');
+            fileName.classList.add('hidden');
+
+            try {
+                // Read file content
+                const text = await file.text();
+                
+                // Validate JSON
+                let jsonData;
+                try {
+                    jsonData = JSON.parse(text);
+                } catch (parseError) {
+                    throw new Error(`Invalid JSON: ${parseError.message}`);
+                }
+
+                // Store file data
+                currentFile = file;
+                currentContent = text;
+
+                // Update UI
+                fileNameText.textContent = file.name;
+                fileName.classList.remove('hidden');
+                jsonEditor.value = text;
+                fileInfo.textContent = `Editing: ${file.name}`;
+                
+                // Update info
+                updateFileInfo();
+
+                // Show editor
+                loading.classList.add('hidden');
+                editorSection.classList.remove('hidden');
+                
+                // Validate JSON initially
+                validateJSON();
+
+            } catch (err) {
+                loading.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                showError(err.message);
+                fileInput.value = '';
+            }
+        });
+
+        // Validate JSON button handler
+        validateBtn.addEventListener('click', validateJSON);
+
+        function validateJSON() {
+            const content = jsonEditor.value.trim();
+            
+            if (content === '') {
+                showValidationStatus('empty', 'Empty content');
+                return;
+            }
+
+            try {
+                JSON.parse(content);
+                showValidationStatus('valid', 'Valid JSON');
+            } catch (error) {
+                showValidationStatus('invalid', `Invalid JSON: ${error.message}`);
+            }
+        }
+
+        // Update file information
+        function updateFileInfo() {
+            const content = jsonEditor.value;
+            const size = currentFile ? formatFileSize(currentFile.size) : 'Unknown';
+            const lines = content.split('\n').length;
+            const chars = content.length;
+
+            fileSize.textContent = size;
+            lineCount.textContent = lines;
+            charCount.textContent = chars.toLocaleString();
+        }
+
+        // Format file size
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        // Show validation status
+        function showValidationStatus(type, message) {
+            validationStatus.className = 'absolute top-2 right-2 px-2 py-1 text-xs rounded-md';
+            validationStatus.textContent = message;
+            
+            switch (type) {
+                case 'valid':
+                    validationStatus.classList.add('bg-green-100', 'text-green-800');
+                    break;
+                case 'invalid':
+                    validationStatus.classList.add('bg-red-100', 'text-red-800');
+                    break;
+                case 'empty':
+                    validationStatus.classList.add('bg-yellow-100', 'text-yellow-800');
+                    break;
+            }
+            
+            validationStatus.classList.remove('hidden');
+        }
+
+        // Save button handler
+        saveBtn.addEventListener('click', () => {
+            hideError();
+            hideSuccess();
+
+            // Validate JSON first
+            const content = jsonEditor.value.trim();
+            if (content === '') {
+                showError('Cannot save empty content');
+                return;
+            }
+
+            try {
+                JSON.parse(content);
+            } catch (error) {
+                showError(`Invalid JSON: ${error.message}`);
+                return;
+            }
+
+            // Create blob and download
+            try {
+                const blob = new Blob([content], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                
+                // Use current file name or default
+                const fileName = currentFile ? currentFile.name : 'edited-json.json';
+                a.download = fileName;
+                
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                showSuccess(`File saved as ${fileName}`);
+            } catch (err) {
+                showError(`Failed to save file: ${err.message}`);
+            }
+        });
+
+        // Auto-update file info when typing
+        jsonEditor.addEventListener('input', () => {
+            updateFileInfo();
+            
+            // Clear validation status while typing
+            if (validationStatus.classList.contains('bg-green-100') || 
+                validationStatus.classList.contains('bg-red-100')) {
+                validationStatus.classList.add('hidden');
+            }
+        });
+
+        // Show error message
+        function showError(message) {
+            errorMessage.textContent = message;
+            error.classList.remove('hidden');
+            success.classList.add('hidden');
+        }
+
+        // Hide error message
+        function hideError() {
+            error.classList.add('hidden');
+        }
+
+        // Show success message
+        function showSuccess(message) {
+            successMessage.textContent = message;
+            success.classList.remove('hidden');
+            error.classList.add('hidden');
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                success.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Hide success message
+        function hideSuccess() {
+            success.classList.add('hidden');
+        }
+
+        // Initialize the editor
+        function init() {
+            // Any initialization code can go here
+        }
+
+        // Call init on load
+        window.addEventListener('load', init);
+    </script>
+</body>
+</html>

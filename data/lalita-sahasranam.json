@@ -1,0 +1,42 @@
+{
+  "title": "Lalita Sahasranam",
+  "author": "Hayagriva",
+  "totalVerses": 1000,
+  "category": "stotram",
+  "difficulty": "advanced",
+  "estimatedReadingTime": 120,
+  "slug": "lalita-sahasranam",
+  "verses": [
+    {
+      "id": 1,
+      "sanskrit": "ॐ श्रीमद्विद्याराज्येश्वर्यै नमः\nश्रीमहात्रिपुरसुन्दर्यै नमः\nश्रीमहाराजराजेश्वर्यै नमः",
+      "transliteration": "oṁ śrīmad-vidyā-rājyeśvaryai namaḥ\nśrī-mahā-tripura-sundaryai namaḥ\nśrī-mahā-rāja-rājeśvaryai namaḥ",
+      "wordMeaning": {
+        "śrīmad": "auspicious",
+        "vidyā": "knowledge",
+        "rājya": "kingdom",
+        "īśvaryai": "to the goddess",
+        "namaḥ": "salutations",
+        "mahā": "great",
+        "tripura": "three cities",
+        "sundaryai": "to the beautiful one",
+        "rāja": "king",
+        "rājeśvaryai": "to the queen of kings"
+      },
+      "translation": "Salutations to the Auspicious Queen of the Kingdom of Knowledge,\nSalutations to the Great Goddess Tripura Sundari,\nSalutations to the Great Queen of Kings.",
+      "meaning": "The Lalita Sahasranam begins with salutations to the Divine Mother in her various aspects. The first name establishes her as the sovereign of all knowledge and wisdom. The second name reveals her as the embodiment of beauty and grace in the three worlds (physical, subtle, and causal). The third name acknowledges her supreme authority over all rulers and powers. These opening names set the foundation for understanding the Goddess as the ultimate reality, encompassing all aspects of existence."
+    },
+    { 
+      "id": 2,
+      "sanskrit": "श्रीचन्द्रिकायै नमः\nश्रीचन्द्रमौलिन्यै नमः\nश्रीचन्द्रकान्तायै नमः",   
+      "transliteration": "śrī-candrikāyai namaḥ\nśrī-candra-moulinyai namaḥ\nśrī-candra-kāntāyai namaḥ",
+      "wordMeaning": {
+        "candrikā": "moonlight",
+        "moulinyai": "one who wears the moon",
+        "kāntāyai": "beloved"
+      },  
+      "translation": "Salutations to the One who is like Moonlight,\nSalutations to the One who wears the Moon on her head,\nSalutations to the Beloved of the Moon.",
+      "meaning": "These names highlight the Goddess's association with the moon, symbolizing her serene and nurturing qualities. The moonlight represents her gentle illumination of the mind and soul, while wearing the moon signifies her control over time and cycles. Being the beloved of the moon emphasizes her enchanting and captivating nature, drawing devotees towards her divine presence."               
+    }
+  ]
+}

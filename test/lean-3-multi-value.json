@@ -1,0 +1,28 @@
+{
+    "students":[
+        {
+            "rollno": 2,
+            "name": "Arisudan Purush Dhakal",
+            "DOB": "2015-11-13",
+            "Address": "Sanepa, Lalitpur, Nepal",
+            "School": "Nagarjuna Academy",
+            "Class": 5
+        },
+         {
+            "rollno": 3,
+            "name": "Chhring Tamang",
+            "DOB": "2015-11-13",
+            "Address": "Sanepa, Lalitpur, Nepal",
+            "School": "Nagarjuna Academy",
+            "Class": 5
+        },
+        {
+            "rollno": 4,
+            "name": "Khusi Poudel",
+            "DOB": "2015-11-13",
+            "Address": "Sanepa, Lalitpur, Nepal",
+            "School": "Nagarjuna Academy",
+            "Class": 5
+        }       
+    ]
+}

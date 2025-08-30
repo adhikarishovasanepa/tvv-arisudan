@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON File Reader</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#6b7280',
+                        accent: '#10b981',
+                        background: '#f9fafb'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background min-h-screen font-sans">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">JSON File Reader</h1>
+            <p class="text-gray-600">Select a JSON file from the data folder to view its contents</p>
+        </header>
+
+        <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+            <div class="flex flex-col md:flex-row gap-4 mb-6">
+                <div class="flex-1">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Select JSON File</label>
+                    <select id="fileSelect" class="w-full p-2 border border-gray-300 rounded-md focus:ring-primary focus:border-primary">
+                        <option value="">-- Select a file --</option>
+                    </select>
+                </div>
+                <div class="flex items-end">
+                    <button id="loadBtn" class="bg-primary hover:bg-primary/90 text-white font-medium py-2 px-4 rounded-md transition-colors duration-200 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                        </svg>
+                        Load File
+                    </button>
+                </div>
+            </div>
+
+            <div id="loading" class="hidden items-center justify-center py-4">
+                <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div>
+                <span class="ml-2 text-gray-600">Loading...</span>
+            </div>
+
+            <div id="error" class="hidden bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded relative mb-4" role="alert">
+                <strong class="font-bold">Error: </strong>
+                <span class="block sm:inline">Failed to load the selected file.</span>
+            </div>
+
+            <div id="jsonContent" class="hidden mt-4">
+                <div class="flex justify-between items-center mb-3">
+                    <h2 class="text-xl font-semibold text-gray-800">File Content</h2>
+                    <button id="copyBtn" class="bg-secondary hover:bg-secondary/90 text-white text-sm font-medium py-1 px-3 rounded transition-colors duration-200 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5" />
+                        </svg>
+                        Copy
+                    </button>
+                </div>
+                <pre id="jsonDisplay" class="bg-gray-50 p-4 rounded-md overflow-auto max-h-96 text-sm"></pre>
+            </div>
+        </div>
+
+        <div id="noFileSelected" class="bg-gray-50 border border-gray-200 rounded-lg p-8 text-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto text-gray-400 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <h3 class="text-lg font-medium text-gray-700 mb-2">No file selected</h3>
+            <p class="text-gray-500">Select a JSON file from the dropdown and click "Load File" to view its contents.</p>
+        </div>
+    </div>
+
+    <script>
+        // Simulate fetching file list from ./data folder
+        // In a real environment, you'd need a server-side component or use the File API
+        const mockFileList = [
+            'sample1.json',
+            'sample2.json',
+            'config.json',
+            'data.json',
+            'settings.json'
+        ];
+
+        // Mock JSON data for demonstration
+        const mockData = {
+            'sample1.json': {
+                "name": "John Doe",
+                "age": 35,
+                "city": "New York",
+                "hobbies": ["reading", "swimming", "coding"],
+                "active": true,
+                "balance": 2500.75
+            },
+            'sample2.json': {
+                "users": [
+                    {
+                        "id": 1,
+                        "name": "Alice",
+                        "email": "alice@example.com",
+                        "role": "admin"
+                    },
+                    {
+                        "id": 2,
+                        "name": "Bob",
+                        "email": "bob@example.com",
+                        "role": "user"
+                    }
+                ],
+                "total": 2,
+                "page": 1
+            },
+            'config.json': {
+                "apiUrl": "https://api.example.com/v1",
+                "timeout": 5000,
+                "retries": 3,
+                "debug": true,
+                "features": {
+                    "analytics": true,
+                    "notifications": false,
+                    "darkMode": true
+                }
+            },
+            'data.json': {
+                "products": [
+                    {
+                        "id": 101,
+                        "name": "Laptop",
+                        "price": 999.99,
+                        "category": "Electronics"
+                    },
+                    {
+                        "id": 102,
+                        "name": "Desk Chair",
+                        "price": 199.50,
+                        "category": "Furniture"
+                    }
+                ],
+                "lastUpdated": "2023-06-15T10:30:00Z"
+            },
+            'settings.json': {
+                "theme": "dark",
+                "language": "en",
+                "notifications": {
+                    "email": true,
+                    "push": false,
+                    "sound": true
+                },
+                "privacy": {
+                    "shareData": false,
+                    "visibleOnline": true
+                }
+            }
+        };
+
+        // Populate file select dropdown
+        const fileSelect = document.getElementById('fileSelect');
+        mockFileList.forEach(filename => {
+            const option = document.createElement('option');
+            option.value = filename;
+            option.textContent = filename;
+            fileSelect.appendChild(option);
+        });
+
+        // Elements
+        const loadBtn = document.getElementById('loadBtn');
+        const jsonContent = document.getElementById('jsonContent');
+        const jsonDisplay = document.getElementById('jsonDisplay');
+        const noFileSelected = document.getElementById('noFileSelected');
+        const loading = document.getElementById('loading');
+        const error = document.getElementById('error');
+        const copyBtn = document.getElementById('copyBtn');
+
+        // Load file button click handler
+        loadBtn.addEventListener('click', () => {
+            const selectedFile = fileSelect.value;
+            
+            if (!selectedFile) {
+                alert('Please select a file first');
+                return;
+            }
+
+            // Show loading state
+            loading.classList.remove('hidden');
+            jsonContent.classList.add('hidden');
+            noFileSelected.classList.add('hidden');
+            error.classList.add('hidden');
+
+            // Simulate network delay
+            setTimeout(() => {
+                try {
+                    // In a real app, you would fetch the file from the server
+                    // For this demo, we're using mock data
+                    if (mockData[selectedFile]) {
+                        jsonDisplay.textContent = JSON.stringify(mockData[selectedFile], null, 2);
+                        jsonContent.classList.remove('hidden');
+                        loading.classList.add('hidden');
+                    } else {
+                        throw new Error('File not found');
+                    }
+                } catch (err) {
+                    error.classList.remove('hidden');
+                    loading.classList.add('hidden');
+                    noFileSelected.classList.remove('hidden');
+                }
+            }, 500);
+        });
+
+        // Copy to clipboard functionality
+        copyBtn.addEventListener('click', () => {
+            const textToCopy = jsonDisplay.textContent;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const originalText = copyBtn.innerHTML;
+                copyBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg> Copied!';
+                setTimeout(() => {
+                    copyBtn.innerHTML = originalText;
+                }, 2000);
+            }).catch(err => {
+                console.error('Could not copy text: ', err);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+```json
+{
+  "title": "Śrī Durga Saptashati",
+  "author": "Mārkaṇḍēya",
+  "totalChapters": 13,
+  "category": "sacred text",
+  "difficulty": "advanced",
+  "estimatedReadingTime": 180,
+  "slug": "durga-saptashati",
+  "chapters": [
+    {
+      "chapterNumber": 2,
+      "chapterTitle": "Dvitīyo’dhyāyaḥ (Second Chapter)",
+      "viniyogah": {
+        "sanskrit": "ॐ मध्यमचरित्रस्य विष्णुऋषिः, महालक्ष्मीर्देवता, उष्णिक् छन्दः, शाकम्भरी शक्तिः, दुर्गा बीजम् वायुस्तत्त्वम्, यजुर्वेदः स्वरूपम्, श्रीमहालक्ष्मीप्रीत्यर्थं मध्यमचरित्रजपे विनियोगः ।",
+        "transliteration": "ōṁ madhyamacaritrasya viṣṇuṛṣiḥ, mahālakṣmīrdevatā, uṣṇik chandaḥ, śākambharī śaktiḥ, durgā bījam vāyustattvam, yajurvedaḥ svarūpam, śrīmahālakṣmīprītyarthaṁ madhyamacaritrajape viniyōgaḥ.",
+        "wordMeaning": {
+          "ōṁ": "sacred syllable",
+          "madhyamacaritrasya": "of the middle episode/section",
+          "viṣṇuḥ": "Vishnu",
+          "ṛṣiḥ": "seer",
+          "mahālakṣmīḥ": "Mahalakshmi",
+          "devatā": "deity",
+          "uṣṇik": "Uṣṇik",
+          "chandaḥ": "meter",
+          "śākambharī": "Śākambharī",
+          "śaktiḥ": "power",
+          "durgā": "Durga",
+          "bījam": "seed (mantra)",
+          "vāyuḥ": "air",
+          "tattvam": "element",
+          "yajurvedaḥ": "Yajur Veda",
+          "svarūpam": "form",
+          "śrīmahālakṣmīprītyartham": "for pleasing Śrī Mahalakshmi",
+          "madhyamacaritrajape": "in the recitation of the middle charitra",
+          "viniyōgaḥ": "application, purpose"
+        },
+        "translation": "Ōṁ. For the middle charitra (section) of the Durga Saptashati, Vishnu is the seer, Mahālakṣmī is the deity, Uṣṇik is the meter, Śākambharī is the power, Durgā is the seed, air is the element, Yajur Veda is the form, and its purpose is the recitation of the middle charitra to please Śrī Mahālakṣmī.",
+        "meaning": "This viniyogaḥ establishes the ritual framework for reciting the Second Chapter (Madhyama Charita) of the Śrī Durga Saptashati, which narrates Mahālakṣmī’s manifestation from the gods’ radiance to slay Mahishasura’s army. It identifies Vishnu as the seer (ṛṣiḥ), Mahālakṣmī as the presiding deity (dēvatā), Uṣṇik as the meter (chandaḥ), Śākambharī as the power (śaktiḥ), Durgā as the seed mantra (bījam), air as the element (vāyustattvam), and Yajur Veda as the scriptural form (svarūpam). The purpose (viniyōgaḥ) is to please Śrī Mahālakṣmī through the recitation (japē) of the Middle Charitra, aligning the devotee with her dynamic energy for overcoming obstacles and restoring dharma."
+      },
+      "dhyanam": {
+        "sanskrit": "ॐ अक्षस्त्रक्परशुं गदेषुकुलिशं पद्मं धनुष्कुण्डिकां\nदण्डं शक्तिमसिं च चर्म जलजं घण्टां सुराभाजनम् ।\nशूलं पाशसुदर्शने च दधतीं हस्तैः प्रसन्नाननां\nसेवे सैरिभमर्दिनीमिह महालक्ष्मीं सरोजस्थिताम् ॥",
+        "transliteration": "ōṁ akṣastrakparaśuṁ gadeṣukuliśaṁ padmaṁ dhanuṣkuṇḍikāṁ\ndaṇḍaṁ śaktimasiṁ ca carma jalajaṁ ghaṇṭāṁ surābhājanam |\nśūlaṁ pāśasudarśane ca dadhatīṁ hastaiḥ prasannānanāṁ\nsēvē sairibhamardinīmiha mahālakṣmīṁ sarojasthitām ||",
+        "wordMeaning": {
+          "ōṁ": "the primordial sound",
+          "akṣa": "rosary",
+          "srak": "garland",
+          "paraśum": "axe",
+          "gadā": "mace",
+          "iṣu": "arrows",
+          "kuliśam": "thunderbolt (Vajra)",
+          "padmam": "lotus",
+          "dhanuḥ": "bow",
+          "kuṇḍikām": "water pot",
+          "daṇḍam": "staff",
+          "śaktim": "spear",
+          "asim": "sword",
+          "ca": "and",
+          "carma": "shield",
+          "jalajam": "lotus (born in water)",
+          "ghaṇṭām": "bell",
+          "surābhājanam": "vessel of nectar",
+          "śūlam": "trident",
+          "pāśa": "noose",
+          "sudarśane": "discus",
+          "dadhatīm": "holding, bearing",
+          "hastaiḥ": "with hands",
+          "prasannānanām": "with a serene face",
+          "sēvē": "I serve, I meditate upon",
+          "sairibhamardinīm": "the crusher of the buffalo-demon (Mahisha)",
+          "iha": "here",
+          "mahālakṣmīm": "Mahalakshmi",
+          "sarojasthitām": "seated on a lotus"
+        },
+        "translation": "Ōṁ. I meditate upon the great Mahālakṣmī, seated on a lotus, the crusher of the buffalo-demon, who bears in her hands a rosary, a garland, an axe, a mace, arrows, a thunderbolt, a lotus, a bow, a water pot, a staff, a spear, a sword, a shield, a lotus, a bell, a vessel of nectar, a trident, a noose, and a discus, and whose face is serene.",
+        "meaning": "This is the Dhyāna Mantra for visualizing Goddess Mahālakṣmī in her form as the slayer of Mahishasura. The verse provides a detailed iconographic description: a multitude of eighteen weapons and objects, symbolizing her complete readiness for battle and her dominion over all aspects of the cosmos, each bestowed by a different god; a serene face (prasannānanām), indicating that her destruction of evil is an act of divine compassion; the title Sairibhamardinīm, meaning 'The Crusher of the Buffalo-Demon,' referencing the main narrative of this chapter; and seated on a lotus (sarojasthitām), symbolizing purity, spiritual authority, and divine birth. Meditating on this form invokes her power to destroy obstacles and delusion."
+      },
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "ॐ ह्रीं ऋषिरुवाच ॥ १ ॥\nदेवासुरमभूद्युद्धं पूर्णमब्दशतं पुरा ॥",
+          "transliteration": "ōṁ hrīṁ ṛṣiruvāca || 1 ||\ndēvāsuramabhūdyuddhaṁ pūrṇamabdaśataṁ purā ||",
+          "wordMeaning": {
+            "ōṁ": "primordial sound",
+            "hrīṁ": "Bīja mantra of Mahalakshmi",
+            "ṛṣiḥ": "the sage",
+            "uvāca": "said",
+            "dēvāsuram": "between the Devas (gods) and Asuras (demons)",
+            "abhūt": "there was",
+            "yuddham": "war, battle",
+            "pūrṇam": "full, complete",
+            "abdaśatam": "hundred years",
+            "purā": "previously, in ancient times"
+          },
+          "translation": "Ōṁ Hrīṁ. The sage said: 'Previously, a battle between the Devas and the Asuras occurred, lasting one hundred full years.'",
+          "meaning": "Sage Markandeya begins the narrative of the second chapter. The sacred syllable Hrīṁ, the seed mantra of Mahalakshmi, is invoked to set the tone for her story. He sets the scene: a cosmic, epoch-long war between the forces of light (Devas) and darkness (Asuras) has taken place. This prolonged conflict establishes the high stakes and the powerful nature of the demonic forces the Goddess will confront."
+        }
+      ]
+    }
+  ]
+}
+```

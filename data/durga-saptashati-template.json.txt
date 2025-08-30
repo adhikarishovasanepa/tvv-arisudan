@@ -1,0 +1,504 @@
+{
+  "title": "Śrī Durga Saptashati",
+  "author": "Mārkaṇḍēya",
+  "totalChapters": 13,
+  "category": "sacred text",
+  "difficulty": "advanced",
+  "estimatedReadingTime": 180,
+  "slug": "durga-saptashati",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "chapterTitle": "Prathamo’dhyāyaḥ (First Chapter)",
+      "viniyogah": {
+        "sanskrit": "ॐ प्रथमचरित्रस्य ब्रह्मा ऋषिः, महाकाली देवता, गायत्री छन्दः, नन्दा शक्तिः, रक्तदन्तिका बीजम्, अग्निस्तत्त्वम्, ऋग्वेदः स्वरूपम्, श्रीमहाकालीप्रीत्यर्थे प्रथमचरित्रजपे विनियोगः ।",
+        "transliteration": "ōṁ prathamacaritrasya brahmā ṛṣiḥ, mahākālī dēvatā, gāyatrī chandaḥ, nandā śaktiḥ, raktadantikā bījam, agnistattvam, ṛgvēdaḥ svarūpam, śrīmahākālīprītyarthē prathamacaritrajapē viniyōgaḥ ।",
+        "wordMeaning": {
+          "ōṁ": "sacred syllable",
+          "prathamacaritrasya": "of the first charita (section)",
+          "brahmā": "Brahma",
+          "ṛṣiḥ": "seer",
+          "mahākālī": "Mahākālī",
+          "dēvatā": "deity",
+          "gāyatrī": "Gāyatrī",
+          "chandaḥ": "meter",
+          "nandā": "Nandā",
+          "śaktiḥ": "power",
+          "raktadantikā": "Raktadantikā",
+          "bījam": "seed",
+          "agnistattvam": "fire element",
+          "ṛgvēdaḥ": "Rig Veda",
+          "svarūpam": "form",
+          "śrīmahākālīprītyarthē": "for the sake of pleasing Śrī Mahākālī",
+          "prathamacaritrajapē": "in the recitation of the first charita",
+          "viniyōgaḥ": "application/purpose"
+        },
+        "translation": "Ōṁ, for the first charita (section) of the Durga Saptashati, Brahma is the seer, Mahākālī is the deity, Gāyatrī is the meter, Nandā is the power, Raktadantikā is the seed, fire is the element, Rig Veda is the form, and its purpose is the recitation of the first charita to please Śrī Mahākālī.",
+        "meaning": "This viniyogaḥ establishes the ritual framework for reciting the First Chapter (Prathama Charita) of the Śrī Durga Saptashati, which narrates Mahākālī’s triumph over the demons Madhu and Kaitabha. It identifies Brahma as the seer (ṛṣiḥ), Mahākālī as the presiding deity (dēvatā), Gāyatrī as the meter (chandaḥ), Nandā as the power (śaktiḥ), Raktadantikā as the seed mantra (bījam), fire as the element (agnistattvam), and Rig Veda as the scriptural form (svarūpam). The purpose (viniyōgaḥ) is to please Śrī Mahākālī through the recitation (japē) of the First Chapter. In the Shakta tradition, this viniyogaḥ sanctifies the recitation, aligning the devotee with Mahākālī’s divine energy during Navaratri or other rituals to remove obstacles and gain spiritual merit."
+      },
+      "dhyanam": {
+        "sanskrit": "ॐ खड्गं चक्रगदेषुचापपरिघाञ्छूलं भुशुण्डीं शिरः\nशङ्खं संदधतीं करैस्त्रिनयनां सर्वाङ्गभूषावृताम्।\nनीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां\nयामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+        "transliteration": "ōṁ khaḍgaṁ cakragadēṣucāpaparighāñchūlaṁ bhuśuṇḍīṁ śiraḥ\nśaṅkhaṁ saṁdadhātīṁ karaistrinayanāṁ sarvāṅgabhūṣāvṛtām |\nnīlāśmadyutimāsyapādadaśakāṁ sēvē mahākālikāṁ\nyāmastautsvapitē harau kamalajō hantuṁ madhuṁ kaiṭabham ||",
+        "wordMeaning": {
+          "ōṁ": "sacred syllable",
+          "khaḍgam": "sword",
+          "cakra": "discus",
+          "gadā": "mace",
+          "iṣu": "arrows",
+          "cāpa": "bow",
+          "parighān": "iron club",
+          "śūlaṁ": "trident",
+          "bhuśuṇḍīm": "a type of powerful gun or lance",
+          "śiraḥ": "head",
+          "śaṅkhaṁ": "conch",
+          "saṁdadhātīm": "holding",
+          "karaiḥ": "with hands",
+          "trinayanām": "three-eyed",
+          "sarvāṅga": "all over the body",
+          "bhūṣā": "ornaments",
+          "āvṛtām": "adorned",
+          "nīlāśma": "blue sapphire/emerald",
+          "dyutim": "radiance",
+          "āsya": "mouths/faces",
+          "pāda": "feet",
+          "daśakām": "ten of",
+          "sēvē": "I serve",
+          "mahākālikām": "the great Goddess Kālī",
+          "yām": "whom",
+          "astaut": "praised",
+          "svapitē": "while sleeping",
+          "harau": "Vishnu (Hari)",
+          "kamalajaḥ": "the lotus-born (Brahmā)",
+          "hantum": "to slay",
+          "madhum": "Madhu",
+          "kaiṭabham": "Kaitabha"
+        },
+        "translation": "Ōṁ. I meditate upon the great Mahākālikā, who holds in her hands a sword, discus, mace, arrows, bow, iron club, trident, bhuśuṇḍī (lance), a severed head, and a conch; who is three-eyed and adorned with ornaments all over her body; who has the radiance of a blue sapphire and possesses ten faces and ten feet. It is she whom the lotus-born Brahmā praised while Vishnu was asleep, to slay the demons Madhu and Kaitabha.",
+        "meaning": "This is a powerful Dhyāna Mantra used to visualize and invoke Goddess Mahākālī before her worship or recitation of her exploits. The verse provides a detailed iconography: a multitude of weapons symbolizing the power to destroy all forms of evil and ignorance; three eyes representing perception of the past, present, and future; ten faces and ten feet symbolizing her omnipresence and power over all directions and dimensions; and a blue sapphire lustre signifying her infinite, cosmic form as the void of space, and her deep, tranquil yet formidable nature. The final line directly references the narrative from the Pratham Charitra (First Chapter) of the Devi Mahatmyam, recalling how Brahmā had to invoke her to awaken Vishnu so he could slay the demons Madhu and Kaitabha, who had emerged from Vishnu's own body. Meditating on this form connects the devotee to her role as the supreme power behind all divine actions."
+      },
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "ॐ नमश्चण्डिकायै",
+          "transliteration": "ōṁ namaścaṇḍikāyai",
+          "wordMeaning": {
+            "ōṁ": "sacred syllable",
+            "namaḥ": "salutations",
+            "caṇḍikāyai": "to Caṇḍikā"
+          },
+          "translation": "Ōṁ, Salutations to Chandika.",
+          "meaning": "This is a common opening invocation (Mantra) for the text, offering reverence and prostrations to the supreme Goddess in her fierce and powerful aspect as Chandika, seeking her blessings before beginning the recitation."
+        },
+        {
+          "id": 2,
+          "sanskrit": "ॐ ऐं मार्कण्डेय उवाच ॥१॥",
+          "transliteration": "ōṁ aiṁ mārkaṇḍēya uvāca ||1||",
+          "wordMeaning": {
+            "ōṁ": "sacred syllable",
+            "aiṁ": "the Bīja (seed) mantra of Goddess Saraswati",
+            "mārkaṇḍēya": "the sage Markandeya",
+            "uvāca": "said"
+          },
+          "translation": "Ōṁ Aiṁ. Sage Markandeya said:",
+          "meaning": "This verse marks the beginning of the narrative. The sage Markandeya, the original narrator of the Devi Mahatmyam, invokes the power of speech and wisdom (with the Bīja 'Aiṁ') and begins to speak the sacred history of the Goddess."
+        },
+        {
+          "id": 3,
+          "sanskrit": "सावर्णिः सूर्यतनयो यो मनुः कथ्यतेऽष्टमः ।\nनिशामय तदुत्पत्तिं विस्तराद् गदतो मम ॥ २ ॥",
+          "transliteration": "sāvarṇiḥ sūryatanayō yō manuḥ kathyatē'ṣṭamaḥ |\nniśāmaya tadutpattiṁ vistarād gadatō mama || 2 ||",
+          "wordMeaning": {
+            "sāvarṇiḥ": "Savarni",
+            "sūryatanayaḥ": "the son of the sun god (Surya)",
+            "yaḥ": "who",
+            "manuḥ": "Manu",
+            "kathyatē": "is spoken of",
+            "aṣṭamaḥ": "the eighth",
+            "niśāmaya": "please listen",
+            "tat": "his",
+            "utpattiṁ": "origin",
+            "vistarād": "in detail",
+            "gadataḥ": "narrating",
+            "mama": "my"
+          },
+          "translation": "Please listen, as I narrate in detail, the origin of him who is spoken of as the eighth Manu, Savarni, the son of the Sun God.",
+          "meaning": "Sage Markandeya addresses his listener (in the original context, a king named Suratha and a merchant named Samadhi) and introduces the subject of his narration. He states that he will now describe the origin story of the eighth Manu of the current cosmic cycle, named Savarni, who is destined to be the son of Surya, the sun god. This sets the stage for the story that follows, which is the divine play of the Goddess that leads to this event."
+        },
+        {
+          "id": 4,
+          "sanskrit": "महामायानुभावेन यथा मन्वन्तराधिपः ।\nस बभूव महाभागः सावर्णिस्तनयो रवेः ॥ ३ ॥",
+          "transliteration": "mahāmāyānubhāvēna yathā manvantarādhipaḥ |\nsa babhūva mahābhāgaḥ sāvarṇistanayō ravēḥ || 3 ||",
+          "wordMeaning": {
+            "mahāmāyā": "the Great Illusion",
+            "anubhāvēna": "by the power",
+            "yathā": "how",
+            "manvantarādhipaḥ": "the lord of a Manvantara",
+            "saḥ": "he",
+            "babhūva": "became",
+            "mahābhāgaḥ": "the illustrious",
+            "sāvarṇiḥ": "Savarni",
+            "tanayaḥ": "son",
+            "ravēḥ": "of the Sun (Ravi)"
+          },
+          "translation": "How, through the power of Mahāmāyā, that illustrious Savarni, the son of the Sun, became the lord of a Manvantara.",
+          "meaning": "This verse concludes the introductory statement by Sage Markandeya. He reveals that the entire story of the eighth Manu, Savarni, is a demonstration of the glorious and mysterious power (anubhāva) of the Goddess Mahāmāyā. It is by her divine will and orchestration that these cosmic events unfold."
+        },
+        {
+          "id": 5,
+          "sanskrit": "स्वारोचिषेऽन्तरे पूर्वं चैत्रवंशसमुद्भवः ।\nसुरथो नाम राजाभूत्समस्ते क्षितिमण्डले ॥ ४ ॥",
+          "transliteration": "svārōciṣē'ntarē pūrvaṁ caitravaṁśasamudbhavaḥ |\nsurathō nāma rājābhūtsamastē kṣitimaṇḍalē || 4 ||",
+          "wordMeaning": {
+            "svārōciṣē": "in the Svārociṣa",
+            "antarē": "in the period",
+            "pūrvaṁ": "previously",
+            "caitravaṁśasamudbhavaḥ": "born in the lunar dynasty",
+            "surathaḥ": "Suratha",
+            "nāma": "by name",
+            "rājā": "king",
+            "abhūt": "was",
+            "samastē": "in the entire",
+            "kṣitimaṇḍalē": "sphere of the earth"
+          },
+          "translation": "Previously, in the Svārociṣa Manvantara, there was a king named Suratha, born in the Chandra dynasty, who ruled over the entire earth.",
+          "meaning": "The sage begins the specific narrative. He introduces King Suratha, a central character in the frame story. He establishes the time period (the previous Svārociṣa Manvantara) and Suratha's noble lineage (the Chandravamsha or Lunar Dynasty). The fact that he ruled the entire world (samaste kṣitimaṇḍale) sets the stage for his subsequent great fall, making his story more impactful."
+        },
+        {
+          "id": 6,
+          "sanskrit": "तस्य पालयतः सम्यक् प्रजाः पुत्रानिवौरसान् ।\nबभूवुः शत्रवो भूपाः कोलाविध्वंसिनस्तदा ॥ ५ ॥",
+          "transliteration": "tasya pālayataḥ samyak prajāḥ putrānivaurasān |\nbabhūvuḥ śatravō bhūpāḥ kōlāvidhvaṁsinastadā || 5 ||",
+          "wordMeaning": {
+            "tasya": "his (Suratha's)",
+            "pālayataḥ": "while protecting",
+            "samyak": "righteously",
+            "prajāḥ": "the subjects",
+            "putrān": "sons",
+            "iva": "like",
+            "aurasān": "legitimate",
+            "babhūvuḥ": "became",
+            "śatravah": "enemies",
+            "bhūpāḥ": "kings",
+            "kōlāvidhvaṁsinah": "destroyers of the line of Kola",
+            "tadā": "then"
+          },
+          "translation": "While he was righteously protecting his subjects like his own legitimate sons, then, other kings who were destroyers of his line became his enemies.",
+          "meaning": "This verse describes the cruel twist of fate that befalls the virtuous King Suratha. Despite being a just and caring ruler who treated his people like his own children, he faced treachery from neighboring kings. The term kōlāvidhvaṁsinaḥ suggests these enemy kings were not just political rivals but were intent on destroying his very lineage and kingdom, marking the beginning of his troubles."
+        },
+        {
+          "id": 7,
+          "sanskrit": "तस्य तैरभवद् युद्धमतिप्रबलदण्डिनः ।\nन्यूनैरपि स तैर्युद्धे कोलाविध्वंसिभिर्जितः ॥ ६ ॥",
+          "transliteration": "tasya tairabhavad yuddhamatiprabaladaṇḍinaḥ |\nnyūnairapi sa tairyuddhē kōlāvidhvaṁsibhirjitaḥ || 6 ||",
+          "wordMeaning": {
+            "tasya": "his (Suratha's)",
+            "taiḥ": "by them (the enemy kings)",
+            "abhavat": "there was",
+            "yuddham": "battle",
+            "atiprabaladaṇḍinaḥ": "of the one wielding a very powerful scepter",
+            "nyūnaiḥ": "by those who were inferior",
+            "api": "even",
+            "saḥ": "he",
+            "yuddhē": "in battle",
+            "kōlāvidhvaṁsibhiḥ": "by the destroyers of his line",
+            "jitaḥ": "was defeated"
+          },
+          "translation": "A battle occurred between him (Suratha), who was a very powerful ruler, and them. Even though they were inferior, he was defeated in battle by those destroyers of his line.",
+          "meaning": "This verse highlights the cruel irony and the first sign of his misfortune. Despite King Suratha being immensely powerful (atiprabaladaṇḍinaḥ), he was defeated by kings who were weaker than him. This unexpected defeat underscores the theme that worldly power is transient and can be overturned by fate, a central theme that will lead him to seek spiritual wisdom."
+        },
+        {
+          "id": 8,
+          "sanskrit": "ततः स्वपुरमायातो निजदेशाधिपोऽभवत् ।\nआक्रान्तः स महाभागस्तैस्तदा प्रबलारिभिः ॥ ७ ॥",
+          "transliteration": "tataḥ svapuramāyātō nijadēśādhipō'bhavat |\nākrāntaḥ sa mahābhāgastaistadā prabalāribhiḥ || 7 ||",
+          "wordMeaning": {
+            "tataḥ": "then",
+            "svapuram": "to his own city",
+            "āyātaḥ": "he came",
+            "nijadēśādhipaḥ": "the lord of his own country",
+            "abhavat": "he became",
+            "ākrāntaḥ": "attacked",
+            "saḥ": "he",
+            "mahābhāgaḥ": "the illustrious one",
+            "taiḥ": "by them",
+            "tadā": "then",
+            "prabalāribhiḥ": "by the powerful enemies"
+          },
+          "translation": "Then, he returned to his own city and became the lord of his own country again. But then, O illustrious one, he was invaded by those powerful enemies.",
+          "meaning": "King Suratha's troubles compound. He manages to return to his capital, but his respite is short-lived. His powerful enemies pursue him and lay siege to his very own capital city, pushing him from a national defeat into a personal crisis."
+        },
+        {
+          "id": 9,
+          "sanskrit": "अमात्यैर्बलिभिर्दुष्टैर्दुर्बलस्य दुरात्मभिः ।\nकोशो बलं चापहृतं तत्रापि स्वपुरे ततः ॥ ८ ॥",
+          "transliteration": "amātyairbalibhirduṣṭairdurabalasya durātmabhiḥ |\nkōśō balaṁ cāpahṛtaṁ tatrāpi svapurē tataḥ || 8 ||",
+          "wordMeaning": {
+            "amātyaiḥ": "by the ministers",
+            "balibhiḥ": "powerful",
+            "duṣṭaiḥ": "wicked",
+            "durabalasya": "of the one who is weak",
+            "durātmabhiḥ": "by the evil-minded ones",
+            "kōśaḥ": "the treasury",
+            "balaṁ": "the army",
+            "ca": "and",
+            "apahṛtaṁ": "was stolen",
+            "tatrāpi": "even there",
+            "svapurē": "in his own city",
+            "tataḥ": "then"
+          },
+          "translation": "Then, even there in his own city, the treasury and the army were stolen by his powerful, wicked, and evil-minded ministers, who took advantage of his weakened state.",
+          "meaning": "This verse describes the ultimate betrayal. Not only is Suratha defeated by external enemies, but his own ministers, whom he trusted, exploit his vulnerability. They usurp his treasury (kōśaḥ) and his military force (balaṁ), leaving him utterly powerless and isolated in the midst of his own kingdom. This complete loss of power, wealth, and trust sets the stage for his renunciation."
+        },
+        {
+          "id": 10,
+          "sanskrit": "ततो मृगयाव्याजेन हृतस्वाम्यः स भूपतिः ।\nएकाकी हयमारुह्य जगाम गहनं वनम् ॥ ९ ॥",
+          "transliteration": "tatō mṛgayāvyājēna hṛtasvāmyaḥ sa bhūpatiḥ |\nēkākī hayamāruhya jagāma gahanaṁ vanam || 9 ||",
+          "wordMeaning": {
+            "tataḥ": "then",
+            "mṛgayāvyājēna": "under the pretext of hunting",
+            "hṛtasvāmyaḥ": "he whose sovereignty was stolen",
+            "saḥ": "he",
+            "bhūpatiḥ": "the king",
+            "ēkākī": "alone",
+            "hayam": "a horse",
+            "āruhya": "having mounted",
+            "jagāma": "went",
+            "gahanaṁ": "dense",
+            "vanam": "forest"
+          },
+          "translation": "Then, that king, whose sovereignty had been stolen, under the pretext of going hunting, mounted a horse and, alone, went into a dense forest.",
+          "meaning": "Stripped of everything, King Suratha is forced to abandon his kingdom. He leaves under a false pretext to avoid further confrontation or humiliation. The image of the king, once ruler of the entire earth, now riding alone (ēkākī) into a dense forest (gahanaṁ vanam) is a powerful symbol of his complete fall from grace and his entry into a life of exile and introspection."
+        },
+        {
+          "id": 11,
+          "sanskrit": "स तत्राश्रममद्राक्षीद् द्विजवर्यस्य मेधसः ।\nप्रशान्तश्वापदाकीर्णं मुनिशिष्योपशोभितम् ॥ १० ॥",
+          "transliteration": "sa tatrāśramamadrākṣīd dvijavaryasya mēdhasaḥ |\npraśāntaśvāpadākīrṇaṁ muniśiṣyōpaśōbhitam || 10 ||",
+          "wordMeaning": {
+            "saḥ": "he",
+            "tatra": "there",
+            "āśramam": "hermitage",
+            "adrākṣīt": "he saw",
+            "dvijavaryasya": "of the excellent Brahmin",
+            "mēdhasaḥ": "of Medhas",
+            "praśānta": "peaceful",
+            "śvāpadākīrṇaṁ": "frequented by wild animals",
+            "muniśiṣya": "by the disciples of the sage",
+            "upaśōbhitam": "adorned"
+          },
+          "translation": "There, he saw the hermitage of the excellent Brahmin, Medhas, which was frequented by peaceful wild animals and beautified by the disciples of the sage.",
+          "meaning": "In the depths of the forest, King Suratha finds a beacon of hope and peace. He discovers the hermitage (āśrama) of the renowned sage Medhas. The description of the hermitage is significant: it is peaceful (praśānta), harmoniously shared with wild animals, and vibrant with spiritual disciples. This serene environment stands in stark contrast to the king's recent life of war, betrayal, and loss, marking the beginning of his spiritual quest."
+        }
+      ]
+    },
+    {
+      "chapterNumber": 2,
+      "chapterTitle": "Dvitīyo’dhyāyaḥ (Second Chapter)",
+      "viniyogah": {
+        "sanskrit": "[To be added: Viniyogaḥ for Middle Charita, typically involving Mahālakṣmī, Vishnu as seer, etc.]",
+        "transliteration": "",
+        "wordMeaning": {},
+        "translation": "",
+        "meaning": ""
+      },
+      "dhyanam": {
+        "sanskrit": "[To be added: Dhyānam for Mahālakṣmī, if applicable]",
+        "transliteration": "",
+        "wordMeaning": {},
+        "translation": "",
+        "meaning": ""
+      },
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 2]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 3,
+      "chapterTitle": "Tṛtīyo’dhyāyaḥ (Third Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 3]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 4,
+      "chapterTitle": "Caturtho’dhyāyaḥ (Fourth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 4]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 5,
+      "chapterTitle": "Pañcamo’dhyāyaḥ (Fifth Chapter)",
+      "viniyogah": {
+        "sanskrit": "[To be added: Viniyogaḥ for Third Charita, typically involving Mahāsarasvatī, etc.]",
+        "transliteration": "",
+        "wordMeaning": {},
+        "translation": "",
+        "meaning": ""
+      },
+      "dhyanam": {
+        "sanskrit": "[To be added: Dhyānam for Mahāsarasvatī, if applicable]",
+        "transliteration": "",
+        "wordMeaning": {},
+        "translation": "",
+        "meaning": ""
+      },
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 5]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 6,
+      "chapterTitle": "Ṣaṣṭho’dhyāyaḥ (Sixth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 6]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 7,
+      "chapterTitle": "Saptamo’dhyāyaḥ (Seventh Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 7]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 8,
+      "chapterTitle": "Aṣṭamo’dhyāyaḥ (Eighth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 8]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 9,
+      "chapterTitle": "Navamo’dhyāyaḥ (Ninth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 9]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 10,
+      "chapterTitle": "Daśamo’dhyāyaḥ (Tenth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 10]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 11,
+      "chapterTitle": "Ekādaśo’dhyāyaḥ (Eleventh Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 11]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 12,
+      "chapterTitle": "Dvādaśo’dhyāyaḥ (Twelfth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 12]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    },
+    {
+      "chapterNumber": 13,
+      "chapterTitle": "Trayodaśo’dhyāyaḥ (Thirteenth Chapter)",
+      "viniyogah": null,
+      "dhyanam": null,
+      "verses": [
+        {
+          "id": 1,
+          "sanskrit": "[To be added: First verse of Chapter 13]",
+          "transliteration": "",
+          "wordMeaning": {},
+          "translation": "",
+          "meaning": ""
+        }
+      ]
+    }
+  ]
+}
